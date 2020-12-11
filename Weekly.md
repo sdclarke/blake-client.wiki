@@ -1,3 +1,40 @@
+## Week of 2020/12/07 - Review
+
+ 
+- Design experiments to get desired inputs and outputs #1
+    - DONE
+    - Some small tweaks (see next week)
+
+- Close out following issues with PRs (see above):
+    - PRs:
+        - https://github.com/sdclarke/blake-client/pull/9
+        - https://github.com/sdclarke/blake-client/pull/8
+    - https://github.com/sdclarke/blake-client/issues/3
+        - DONE
+    - https://github.com/sdclarke/blake-client/issues/5
+        - DONE
+    - https://github.com/sdclarke/blake-client/issues/6
+        - DONE
+
+
+
+## Week of 2020/12/14 - Todo
+- Push work related to bb-worker for BLAKE3 compatability and merge any associated PRs
+- Planning for Milestone 2
+    - Opening up issues
+    - Having rough idea of timescales
+- Tweaks to experiments
+    - Using `/dev/zero` instead of `/dev/random`
+        - Facilitatates reproducibility in experiments + can talk about deduplication performance
+        - Affect the number of files being created/used in input root
+            - Can test hashing performance compaed to sha256
+- Add metrics to client
+    - WIP PR: https://github.com/sdclarke/blake-client/pull/10
+- Remaining implementation work for: 
+    - https://github.com/sdclarke/blake-client/issues/4
+- Stretch goal: unit tests:
+    - https://github.com/sdclarke/blake-client/issues/11
+
 # Week of 2020/11/30 - Review
 
 - Create wiki pages
