@@ -1,24 +1,26 @@
-## Week of 2020/12/07 - Review
+# Week of 2021-01-11
+## Todo
 
- 
-- Design experiments to get desired inputs and outputs #1
-    - DONE
-    - Some small tweaks (see next week)
+- Push all remaining work and ensure it is in github
+    - bb-worker BLAKE 3 compatability
+    - Client metrics
+    - CLI support for experiments
 
-- Close out following issues with PRs (see above):
-    - PRs:
-        - https://github.com/sdclarke/blake-client/pull/9
-        - https://github.com/sdclarke/blake-client/pull/8
-    - https://github.com/sdclarke/blake-client/issues/3
-        - DONE
-    - https://github.com/sdclarke/blake-client/issues/5
-        - DONE
-    - https://github.com/sdclarke/blake-client/issues/6
-        - DONE
+- Update wiki for changes to experiment design (see 2020-12-14 notes)
 
+- Plan and scheduleRemaining tasks for milestone 1
+    - Experiment design
 
+- Planning for Milestone 2
+    - Opening up issues
+    - Having rough idea of timescales
 
-## Week of 2020/12/14 - Todo
+- Planning for Milestone 3
+    - Opening up issues
+    - Having rough idea of timescales
+
+# Week of 2020/12/14
+## Todo
 - Push work related to bb-worker for BLAKE3 compatability and merge any associated PRs
 - Planning for Milestone 2
     - Opening up issues
@@ -35,21 +37,35 @@
 - Stretch goal: unit tests:
     - https://github.com/sdclarke/blake-client/issues/11
 
-# Week of 2020/11/30 - Review
+## Review
 
-- Create wiki pages
-    - https://github.com/sdclarke/blake-client/wiki/Weekly
-- Push latest code changes in all repositories
-    - https://github.com/sdclarke/blake-client/pull/8
-        - Uploading blobs for constructing an input root
-    - https://github.com/sdclarke/blake-client/pull/9
-        - Executing actions once all blobs have been uploaded
-- Design experiments to get desired inputs and outputs #1
-    - Still to be started
-- Make PRs for issues that can be completed
-    - See above
+- Push work related to bb-worker for BLAKE3 compatability and merge any associated PRs
+    - Work done, but still need to have this on github.
 
-# Week of 2020/12/07 - Todo
+- Planning for Milestone 2
+    - Opening up issues
+    - Having rough idea of timescales
+        - Still Todo
+
+- Tweaks to experiments
+    - Using /dev/zero instead of /dev/random
+        - Facilitatates reproducibility in experiments + can talk about deduplication performance
+        - Affect the number of files being created/used in input root
+            Can test hashing performance compaed to sha256
+                - Still Todo wiki needs to be changed.
+    
+- Add metrics to client
+    - WIP PR: https://github.com/sdclarke/blake-client/pull/10
+    - Done, just needs pushing and merging.    
+    Remaining implementation work for:
+    - https://github.com/sdclarke/blake-client/issues/4
+    - Done, just needs PR up, pushed and merged.    
+    Stretch goal: unit tests:
+        - https://github.com/sdclarke/blake-client/issues/11
+        - Still TODO
+
+# Week of 2020/12/07
+## Todo
 - Planning for Milestone 2
     - Opening up issues
     - Having rough idea of timescales 
@@ -65,11 +81,42 @@
 - Stretch goal: unit tests:
     - https://github.com/sdclarke/blake-client/issues/11
 
+## Review
+- Design experiments to get desired inputs and outputs #1
+    - DONE
+    - Some small tweaks (see next week)
+
+- Close out following issues with PRs (see above):
+    - PRs:
+        - https://github.com/sdclarke/blake-client/pull/9
+        - https://github.com/sdclarke/blake-client/pull/8
+    - https://github.com/sdclarke/blake-client/issues/3
+        - DONE
+    - https://github.com/sdclarke/blake-client/issues/5
+        - DONE
+    - https://github.com/sdclarke/blake-client/issues/6
+        - DONE
+
 # Week of 2020/11/30
+## Todo
 * Create wiki pages
 * Push latest code changes in all repositories
 * Design experiments to get desired inputs and outputs [#1](https://github.com/sdclarke/blake-client/issues/1)
 * Make PRs for completed issues
+
+## Review
+- Create wiki pages
+    - https://github.com/sdclarke/blake-client/wiki/Weekly
+- Push latest code changes in all repositories
+    - https://github.com/sdclarke/blake-client/pull/8
+        - Uploading blobs for constructing an input root
+    - https://github.com/sdclarke/blake-client/pull/9
+        - Executing actions once all blobs have been uploaded
+- Design experiments to get desired inputs and outputs #1
+    - Still to be started
+- Make PRs for issues that can be completed
+    - See above
+
 
 # Week of 2020/11/23
 * Add calls to `Execute` to client
