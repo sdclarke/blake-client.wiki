@@ -10,7 +10,6 @@ For the purposes of this documentation, any input files will be referred to as `
 
 Due to an problem uncovered in testing, the above commands have been modified so that if the input file is copied to make the output file after having done other operations, which is the case in the final 2 commands, the copy is moved to the beginning to avoid making changed to the input files directly.
 
-
 # Inputs
 The specific content of the inputs for the above commands is not too important, so it can be generated as needed using commands such as ~~`dd if=/dev/random of=in0 bs=1024 count=1`~~ `dd if=/dev/zero of=in0 bs=1024 count=1` (I have decided to use `/dev/zero` instead of `/dev/random` to make the inputs reproducible) to create a random file of 1KiB size. The `bs` and `count` arguments can be modified to adjust the size of the resulting file.
 
@@ -33,3 +32,6 @@ I will define large inputs as the range of 2MiB < n <= 50MiB. Obviously, things 
 
 ## Huge inputs
 I will do tests on input blobs around the maximum size that the storage back end can handle for individual blobs. I will also do test which create output blobs around the maximum size too. In the setup as I have it defined currently, this maximum is 565125120 bytes. I will test in a 10MiB range above and below this value with 1MiB steps. When going above this value, the SHA256 hashing should fail, but the BLAKE3ZCC should continue to work. So for inputs that will require a range of 529MiB to 549MiB. To generate outputs of that size, I will need various combinations of input sizes, such as 264.5MiB to 274.5MiB for both blobs, one blob in the 529-549 range.
+
+# Update
+The inputs described above have proved to be too many, which is to say that the fact that they are combined in pairs creates far too many data sets when using the above definitions. In order to keep things feasible I will instead take 4 values from the ranges defined above, which results in 12 combinations per range of input sizes when considering that each must be used as the first input and the second input.
