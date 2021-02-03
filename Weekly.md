@@ -1,3 +1,33 @@
+# Week of 2021-02-03
+## Todo
+
+- Plan and schedule
+    - 23rd Mar feature freeze (internal deadline)
+    - 16th Apr Codefreeze
+    - 23rd Apr report deadline
+    - Report 15000 words
+
+    - Remaining tasks for milestone 1
+        - Analysis and figure creation for all [data generated](https://github.com/sdclarke/blake-client/pull/12)
+
+    - Meet with Gareth
+        - Discuss milestone 1 results
+        - Work done so far.
+        - Report
+        - Milestone 2 + 3 plans.
+        - Scott to arrange.
+
+    - Outline of report.
+
+    - Planning for Milestone 2
+        - Opening up issues
+        - Having rough idea of timescales
+
+    - Planning for Milestone 3
+        - Opening up issues
+        - Having rough idea of timescales
+
+
 # Week of 2021-01-11
 ## Todo
 
@@ -8,16 +38,35 @@
 
 - Update wiki for changes to experiment design (see 2020-12-14 notes)
 
-- Plan and scheduleRemaining tasks for milestone 1
-    - Experiment design
+- Plan and schedule
+    - Remaining tasks for milestone 1
+      - Experiment design
 
-- Planning for Milestone 2
-    - Opening up issues
-    - Having rough idea of timescales
+    - Planning for Milestone 2
+      - Opening up issues
+      - Having rough idea of timescales
 
-- Planning for Milestone 3
-    - Opening up issues
-    - Having rough idea of timescales
+    - Planning for Milestone 3
+      - Opening up issues
+      - Having rough idea of timescales
+
+## Review
+
+- Push all remaining work and ensure it is in github (DONE)
+    - bb-worker BLAKE 3 compatability
+        - https://github.com/sdclarke/bb-remote-execution/tree/blake3zcc
+    - Client metrics
+        - https://github.com/sdclarke/blake-client/pull/10
+    - CLI support for experiments
+        - https://github.com/sdclarke/blake-client/pull/12
+
+- Update wiki for changes to experiment design (see 2020-12-14 notes) (DONE)
+    - Changes made in place at https://github.com/sdclarke/blake-client/wiki/Milestone-1-Experiments
+
+- Experiments for milestone 1 have been carried out.
+    - https://github.com/sdclarke/blake-client/pull/12
+    - Analysis and figure creation still TBD
+
 
 # Week of 2020/12/14
 ## Todo
