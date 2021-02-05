@@ -26,6 +26,31 @@
     - Planning for Milestone 3
         - Opening up issues
         - Having rough idea of timescales
+## Review - 2021-02-05
+   * Remaining tasks for milestone 1
+       * Analysis and figure creation for all data generated
+           * Some tooling required to analyse, so need to push back review of this.
+           * Have it ready for 9th Feb
+
+- Discovery of mechanism to speed up hashing mechanism (50% improvements, faster than using sha256 in most cases)
+   * Outline of report.
+   * Planning for Milestone 2
+       * Opening up issues
+       * Having rough idea of timescales
+   * Planning for Milestone 3
+       * Opening up issues
+       * Having rough idea of timescales
+
+- Aim to get all planning complete for 12th Feb
+
+- Meet with Gareth ASAP afterwards
+   * Meet with Gareth
+       * Discuss milestone 1 results
+       * Work done so far.
+       * Report
+       * Milestone 2 + 3 plans.
+       * Scott to arrange.
+
 
 
 # Week of 2021-01-11
