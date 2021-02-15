@@ -1,3 +1,45 @@
+# Review - 2021-02-12
+
+- Remaining tasks for milestone 1
+    - Analysis and figure creation for all data generated
+        - Figure 1: Comparison of hashing times between SHA256 + BLAKE3 as a function of blob size
+            - Beginning to see differences at highest blob size
+            - ACTION: Scott to get additional datapoints at higher blobsize
+            - ACTION: Let's get more metrics to show differences
+                - Storage size key, use docker images and make small changes
+    - Some tooling required to analyse, so need to push back review of this.
+        - DONE.
+        - ACTION: Scott to push to github
+        - Extracting logs from actionResult protobuf and pretty printing output.
+
+- Discovery of mechanism to speed up hashing mechanism (50% improvements, faster than using sha256 in most cases)
+
+- Milestone 2 work
+    - Managed to work with recc!!!
+    - Successfully built libcyaml
+    - However was not successful with ctags, probable bug in BLAKE3 implementation on client and/or server. Was successful with SHA256.
+    - ACTION: Scott to open up issues (see below)
+
+- Outline of report.
+    - ACTION: Scott to open up issue
+
+- Planning for Milestone 2
+    - Opening up issues
+    - Having rough idea of timescales
+- Planning for Milestone 3
+    - Opening up issues
+    - Having rough idea of timescales
+
+- Aim to get all planning complete for 19th Feb
+
+- Meet with Gareth ASAP afterwards
+    - Meet with Gareth
+        - Discuss milestone 1 results
+        - Work done so far.
+        - Report
+        - Milestone 2 + 3 plans.
+        - Scott to arrange.
+
 # Week of 2021-02-03
 ## Todo
 
