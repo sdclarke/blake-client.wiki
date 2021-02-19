@@ -1,3 +1,58 @@
+# Week of 2021-02-19
+## Todo
+
+- Remaining tasks for milestone 1
+    - Analysis and figure creation for all data generated
+        - Figure 1: Comparison of hashing times between SHA256 + BLAKE3 as a function of blob size
+            - Beginning to see differences at highest blob size
+            - ACTION: Scott to get additional datapoints at higher blobsize
+            - ACTION: Let's get more metrics to show differences
+                - Storage size key, use docker images and make small changes
+    - Some tooling required to analyse, so need to push back review of this.
+        - ACTION: Scott to push to github
+        - Extracting logs from actionResult protobuf and pretty printing output.
+
+- Milestone 2 work
+    - ACTION: Scott to open up issues
+    - ACTION: Scott to push recc fork to own personal github
+    - ACTION: Scott to open issue and report on preliminary results of decomposition of docker images.
+
+- Outline of report.
+    - ACTION: Scott to open up issue
+
+- Planning for Milestone 2
+    - Opening up issues
+    - Having rough idea of timescales
+- Planning for Milestone 3
+    - Opening up issues
+    - Having rough idea of timescales
+
+## Review
+
+- Remaining tasks for milestone 1
+    - Not managed to do this yet (see last week's notes)
+    - Pushed to TODO for this week.
+
+- Milestone 2 work
+    - Not managed to open up issues yet (see last week's notes
+        - pushed to TODO for this week.
+    - However was not successful with ctags, probable bug in BLAKE3 implementation on client and/or server. Was successful with SHA256.
+        - Down to collisons between mapping of digests to blobs
+        - Fixes in place and now all works \o/
+        - ACTION: Scott to push fork to own personal github
+    - Started looking at decomposition of docker images to approximate client behaviour during uploads.
+        - ACTION: Scott to open issue and report on preliminary results.
+
+- Outline of report.
+- Planning for Milestone 2
+- Planning for Milestone 3
+    - All still TODO
+
+- Met with Gareth
+    - Discussed report
+    - Discused remaining work todo and deadlines
+
+
 # Review - 2021-02-12
 
 - Remaining tasks for milestone 1
