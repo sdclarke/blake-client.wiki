@@ -1,3 +1,63 @@
+# Week of 2021-02-26
+## Todo
+
+- Remaining tasks for milestone 1
+    - Scott to update https://github.com/sdclarke/blake-client/issues/16 with data obtained so far.
+    - Scott to obtain additional datapoints in more controlled settings.
+    - Scott to merge branches from `blake-client` to master e.g. `experiments ` branch.
+
+- Milestone 2 work
+    - Update milestone 2 issues and close out any work already done.
+    - Make decision on whether BuildStream implementation is viable.
+
+- Outline of report
+    - Finish outline for review and post up in issue.
+
+## Review
+
+- Remaining tasks for milestone 1
+    - Analysis and figure creation for all data generated
+        - Figure 1: Comparison of hashing times between SHA256 + BLAKE3 as a function of blob size
+            - Opened up https://github.com/sdclarke/blake-client/issues/16
+            - Additional datapoints required.
+                - Storage size key, use docker images and make small changes
+    - Some tooling required to analyse, so need to push back review of this.
+        - Extracting logs from actionResult protobuf and pretty printing output.
+        - ACTION: Scott to push to github
+            - DONE: https://github.com/sdclarke/blake-client/tree/experiments
+       
+
+- Milestone 2 work
+    - ACTION: Scott to open up issues
+        - DONE: https://github.com/sdclarke/blake-client/issues/17
+    - ACTION: Scott to push recc fork to own personal github
+        - DONE: https://github.com/sdclarke/recc
+    - ACTION: Scott to open issue and report on preliminary results of decomposition of docker images.
+        - DONE: https://github.com/sdclarke/blake-client/issues/17
+
+- Outline of report.
+    - ACTION: Scott to open up issue
+        - Started, still in progress.
+
+- Planning for Milestone 2
+    - Opening up issues
+        - DONE: https://github.com/sdclarke/blake-client/issues/17
+        - Design of experiments to demonstrate use of recc with BLAKE
+            - Tie into findings found with milestone 1
+        - See if we can make this work with BuildStream
+        - If not, fall-back to modelling "buildStream" workloads with dummy client.
+    - Having rough idea of timescales
+        - Approximately 3 weeks (at 30% time)
+        - 2 weeks for implementation work
+        - 1 week for experiments
+        - Ensure that you do experiments as you go along!
+- Planning for Milestone 3
+    - Opening up issues
+        - Still TODO
+    - Having rough idea of timescales
+        - Earmarked 1 week of work (at 30% time)
+
+
 # Week of 2021-02-19
 ## Todo
 
