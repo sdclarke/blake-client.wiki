@@ -1,3 +1,48 @@
+# Week of 2021-03-05
+
+
+## Todo
+
+- Remaining tasks for milestone 1
+    - Set up VM/container for running experiments in controlled environment
+    - Finish up all experiments + interpreted results
+- Milestone 2 work
+    - https://github.com/sdclarke/blake-client/issues/13
+        - Update with plans moving forward if not using BuildStream
+    - https://github.com/sdclarke/blake-client/issues/14
+    - https://github.com/sdclarke/blake-client/issues/15
+        - Reword to make clear that we're using Recc + mock client
+    - https://github.com/sdclarke/blake-client/issues/17
+        - Continue work on this and report progress in issue.
+    - Open issues related to experimental design.
+- Outline of report
+    - Complete outline
+        - Send to Gareth and Chris
+        - Once complete put in Wiki and close issue 18.
+
+## Review
+
+- Remaining tasks for milestone 1
+    - Scott to update https://github.com/sdclarke/blake-client/issues/16 with data obtained so far.
+        - DONE https://github.com/sdclarke/blake-client/pull/12
+    - Scott to obtain additional datapoints in more controlled settings.
+        - Still need to complete additional experiments and get interpreted results from this.
+    - Scott to merge branches from `blake-client` to master e.g. `experiments` branch.
+        - DONE https://github.com/sdclarke/blake-client/pull/12
+
+- Milestone 2 work
+    - Update milestone 2 issues and close out any work already done.
+        - DONE: https://github.com/sdclarke/blake-client/milestone/2
+    - Make decision on whether BuildStream implementation is viable.
+        - Too many buildbox dependencies to reasonably modify within the timeframe.
+        - Move forward with mock client.
+
+- Outline of report
+    - Finish outline for review and post up in issue.
+        - In progress: https://github.com/sdclarke/blake-client/issues/18
+
+
+
 # Week of 2021-02-26
 ## Todo
 
