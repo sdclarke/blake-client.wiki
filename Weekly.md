@@ -1,6 +1,49 @@
+# Week of 2021-03-12
+## Todo
+
+- Remaining tasks for milestone 1
+    - Finish up all experiments + interpreted results
+        - ACTION: Scott to push (graphs and raw data)
+        - ACTION: Scott to put in set of slides to make sure coherent story is being told.
+
+- Milestone 2:
+    - Close out:
+        - https://github.com/sdclarke/blake-client/issues/13
+        - https://github.com/sdclarke/blake-client/issues/14
+        - https://github.com/sdclarke/blake-client/issues/15
+    - Work for custom client, plan and start work on:
+        - https://github.com/sdclarke/blake-client/issues/17
+    - Open issues related to experimental design.
+
+- Outline of report
+    - Scott to send today (2021-03-12)
+
+## Review
+- Remaining tasks for milestone 1
+    - Set up VM/container for running experiments in controlled environment
+    - Finish up all experiments + interpreted results
+        - Plenty of interesting data!
+        - ACTION: Scott to push (graphs and raw data)
+        - ACTION: Scott to put in set of slides to make sure coherent story is being told.
+- Milestone 2 work
+    - https://github.com/sdclarke/blake-client/issues/13
+        - Update with plans moving forward if not using BuildStream
+    - https://github.com/sdclarke/blake-client/issues/14
+    - https://github.com/sdclarke/blake-client/issues/15
+        - Reword to make clear that we're using Recc + mock client
+            - Issue gardening, still TODO
+    - https://github.com/sdclarke/blake-client/issues/17
+        - Continue work on this and report progress in issue.
+            - Still TODO
+    - Open issues related to experimental design.
+        - Still TODO
+- Outline of report
+    - Complete outline
+        - Send to Gareth and Chris
+        - Once complete put in Wiki and close issue 18.
+        - Still TODO
+
 # Week of 2021-03-05
-
-
 ## Todo
 
 - Remaining tasks for milestone 1
