@@ -1,3 +1,47 @@
+# Week of 2021-03-19
+
+## Todo
+
+- remaining tasks for milestone 1
+    - ACTION: Chris to review graphs in presentation before Mon meeting.
+    - ACTION: Scott to complete experiments:
+        - One more datapoint with different decomposition sizes
+
+## Review
+- Remaining tasks for milestone 1
+    - Finish up all experiments + interpreted results
+        - ACTION: Scott to push (graphs and raw data)
+            - DONE: https://github.com/sdclarke/blake-client/tree/newexperiments
+            - Merge to master so that we're not working off disparate branches
+        - ACTION: Scott to put in set of slides to make sure coherent story is being told.
+            - [Slides](https://docs.google.com/presentation/d/1dAYpVTtd8xBJJ6LbaN8JqOHTsXjwE699_FowX0bIaZ4/edit#slide=id.gc759d9ea42_0_29)
+            - Scott has run further experiments to further flesh out story
+                - Different decomposition sizes
+                - Experiments with pre-populated cache with BLAKE3ZCC
+            - Remaining experiments:
+                - One more datapoint with different decomposition sizes
+            - Chris/Scott to have meeting on Monday (2021-03-22) to review M1 graphs.
+
+- Milestone 2:
+    - Close out:
+        - https://github.com/sdclarke/blake-client/issues/13
+        - https://github.com/sdclarke/blake-client/issues/14
+        - https://github.com/sdclarke/blake-client/issues/15
+            - Still TODO
+    - Work for custom client, plan and start work on:
+        - https://github.com/sdclarke/blake-client/issues/17
+            - Work has already started on this, most of the implementation work required to make the clients upload partial blobs is done in https://github.com/sdclarke/blake-client/tree/decompose
+                - Need to provide some CLI options to switch on/off this feature and merge to master.
+    - Open issues related to experimental design.
+        - Using docker images, changing
+            - Base layer vs leaf layer with BLAKE/SHA256
+            - Provide interpretations based on knowledge from M1
+            - Might be worth considering different 'applications' rootfs,qcow2 images
+        - Be good to come up with experimental plan for Monday meeting.
+
+- Outline of report
+    - Scott to send today (2021-03-12)
+
 # Week of 2021-03-12
 ## Todo
 
