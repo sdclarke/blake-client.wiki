@@ -1,3 +1,30 @@
+# Week of 2021-04-09
+
+## Project writing
+
+### Timelines
+
+- Intro/Chapter 1:
+    - Draft sent today (2021-04-09)
+    - Feedback for Tues (2021-04-13)
+    - Final chapters ready Fri (2021-04-16)
+
+- Chapter 2
+    - Data prepration ready for Mon (2021-04-12)
+    - Data review Tues (2021-04-13)
+    - Draft ready Thurs (2021-04-15)
+    - Feedback for Mon (2021-04-19)
+    - Final chapter ready Wed (2021-04-21)
+
+- Analysis/Future work
+    - Draft ready Mon (2021-04-19)
+    - Feedback for Tues (2021-04-20)
+    - Final version ready Thurs (2021-04-22)
+
+- Report put together
+    - Draft ready Tues (2021-04-20)
+    - Final review and project submission Thurs (2021-04-22)
+
 # Week of 2021-03-19
 
 ## Todo
